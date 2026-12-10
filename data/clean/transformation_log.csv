@@ -1,0 +1,16 @@
+dataset,step,action,reason,rows_before,rows_after
+World Cup 2026.csv,strip,Stripped whitespace in text columns,Avoid failed joins,48,48
+World Cup 2026.csv,names,"Renamed ""Bosnia & Herz."" to ""Bosnia and Herzegovina""",Same spelling as matches.csv / teams.csv,48,48
+World Cup 2026.csv,recode,"last_wc_result ""—"" -> ""Did not qualify"" (13 teams)","""—"" is not a missing value but ""not at the 2022 World Cup""",48,48
+World Cup 2026.csv,drop,Dropped 8 columns: group opponents/strongest team + confederation aggregates,Derivable from matches.csv or repeated averages; avoids double counting,48,48
+World Cup 2026.csv,replace,"FIFA ranking replaced with official 1 Apr 2026 ranking (23 teams differed, e.g. Turkiye 42 -> 22); June 2026 ranking added",Dataset column did not match FIFA official release it cites,48,48
+World Cup 2026.csv,validate,"Checked: 48 unique teams, market values > 0, probabilities in 0-100",Sanity checks,48,48
+matches.csv,types,date -> datetime; decided_by_penalties -> True/False; extra_time flag from notes,Correct types; extra time only appears in free-text notes,104,104
+matches.csv,validate,Winner consistent with score for all 104 matches; all 48 team names match the team file,Sanity checks,104,104
+teams.csv,derive,Stage reached derived from matches.csv (0=Group ... 6=Champion) instead of eliminated_round,teams.csv inconsistent: South Africa wrong; England/France labelled differently,48,48
+matches.csv,derive,"Group tables computed (points, head-to-head, GD, GF) -> group_position",Needed for expected-vs-actual within each group; validated: top-2 + 8 best thirds = 32 qualifiers,72,48
+merged,merge,Joined team info + group table + stage reached + match record + host flag (1:1 on team),One row per team for analysis/Tableau,48,48
+merged,feature,"Added value_rank, value_rank_in_group, group_gap, value_share_of_group_pct","Simple, transparent expected-vs-actual measures (no model)",48,48
+merged,outliers,IQR check on market value and goals; outliers kept,"Values are real (e.g. France squad value), not errors",48,48
+manual_fifa_groupD_team_match_stats.csv,add,"Added xG, shots, shots on target, possession for the 6 Group D matches from FIFA post-match reports (goals cross-checked with matches.csv)",mominullptr xG dataset rejected (Turkiye xG 0.40 vs FIFA 2.13; 19 impossible save counts),12,12
+groupD,feature,"Team totals: finishing_gap, conceding_gap, xg_difference, xg_per_shot, conversion_pct",Separate chance creation (xG) from finishing/luck (goals - xG),12,4

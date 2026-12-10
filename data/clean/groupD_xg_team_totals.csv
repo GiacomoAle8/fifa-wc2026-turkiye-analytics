@@ -1,0 +1,5 @@
+team,goals_for,goals_against,xg,xg_against,shots,shots_on_target,opp_shots,finishing_gap,conceding_gap,xg_difference,xg_per_shot,conversion_pct
+United States,8,4,5.24,2.62,44,15,22,2.76,1.38,2.62,0.119,18.2
+Turkiye,3,5,5.5,3.13,70,14,34,-2.5,1.87,2.37,0.079,4.3
+Australia,2,2,2.0,3.53,26,11,47,0.0,-1.53,-1.53,0.077,7.7
+Paraguay,2,4,1.25,4.71,23,5,60,0.75,-0.71,-3.46,0.054,8.7

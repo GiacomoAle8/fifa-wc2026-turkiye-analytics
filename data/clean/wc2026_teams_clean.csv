@@ -1,0 +1,49 @@
+team,group,confederation,wc_appearances,world_titles,best_result_before,last_wc_result,star_player,market_value_eur_m,prob_qualify_group_pct,prob_title_pct,debut,pre_tournament_category,fifa_rank_apr2026,fifa_rank_jun2026,group_points,group_gf,group_ga,group_gd,group_position,stage_reached,stage_reached_label,advanced_from_group,matches_played,wins,draws,losses,goals_for,goals_against,host_nation,value_rank,value_rank_in_group,group_gap,value_share_of_group_pct
+France,I,UEFA,16,2,Champion,Final,Kylian Mbappe,1580,93,22.2,False,Favorite,1,3,9,10,2,8,1,4,Semifinal,True,8,6,0,2,20,10,False,1,1,0,56.7
+Spain,H,UEFA,16,1,Champion,Champion,Lamine Yamal,1250,92,20.0,False,Favorite,2,2,7,5,0,5,1,6,Champion,True,8,7,1,0,14,1,False,2,1,0,60.5
+Argentina,J,CONMEBOL,19,3,Champion,Champion,Lionel Messi,980,88,12.5,False,Strong Contender,3,1,9,8,1,7,1,5,Final,True,8,7,0,1,19,8,False,5,1,0,59.4
+England,L,UEFA,17,1,Champion,Final,Jude Bellingham,1250,90,15.4,False,Favorite,4,4,7,6,2,4,1,4,Semifinal,True,8,6,1,1,20,12,False,2,1,0,63.6
+Portugal,K,UEFA,9,0,Semifinal,Quarterfinal,Cristiano Ronaldo,980,90,11.1,False,Strong Contender,5,5,5,6,1,5,2,2,Round of 16,True,5,2,2,1,8,3,False,5,1,-1,51.2
+Brazil,C,CONMEBOL,23,5,Champion,Quarterfinal,Vinicius Jr,1100,90,12.5,False,Strong Contender,6,6,7,7,1,6,1,2,Round of 16,True,5,3,1,1,10,4,False,4,1,0,53.7
+Netherlands,F,UEFA,11,0,Final,Quarterfinal,Virgil van Dijk,870,88,5.0,False,Strong Contender,7,8,7,10,4,6,1,1,Round of 32,True,4,2,1,1,11,5,False,8,1,0,40.8
+Morocco,C,CAF,7,0,Semifinal,Semifinal,Hakim Ziyech,620,82,2.5,False,Possible,8,7,7,6,3,3,2,3,Quarterfinal,True,6,4,1,1,10,6,False,13,2,0,30.2
+Belgium,G,UEFA,16,0,Semifinal,Quarterfinal,Kevin De Bruyne,680,80,3.0,False,Possible,9,9,5,6,2,4,1,3,Quarterfinal,True,6,3,2,1,14,7,False,9,1,0,52.5
+Germany,E,UEFA,20,4,Champion,Group Stage,Florian Wirtz,980,92,7.1,False,Strong Contender,10,10,6,10,4,6,1,1,Round of 32,True,4,2,0,2,11,5,False,5,1,0,52.3
+Croatia,L,UEFA,9,0,Final,3rd Place,Luka Modric,350,68,1.2,False,Possible,11,11,6,5,5,0,2,1,Round of 32,True,4,2,0,2,6,7,False,27,2,0,17.8
+Colombia,K,CONMEBOL,7,0,Quarterfinal,Group Stage,Luis Diaz,660,78,2.5,False,Possible,13,13,7,4,1,3,1,2,Round of 16,True,5,3,1,1,5,1,False,10,2,1,34.5
+Senegal,I,CAF,4,0,Quarterfinal,Quarterfinal,Sadio Mane,500,78,2.5,False,Possible,14,15,3,8,6,2,3,1,Round of 32,True,4,1,0,3,10,9,False,18,3,0,18.0
+Mexico,A,CONCACAF,17,0,Quarterfinal,Group Stage,Hirving Lozano,650,80,1.2,False,Possible,15,14,9,6,0,6,1,2,Round of 16,True,5,4,0,1,10,3,True,11,1,0,41.7
+United States,D,CONCACAF,7,0,3rd Place,Group Stage,Folarin Balogun,520,75,2.5,False,Possible,16,17,6,8,4,4,1,2,Round of 16,True,5,3,0,2,11,8,True,17,2,1,32.7
+Uruguay,H,CONMEBOL,15,2,Champion,Group Stage,Federico Valverde,580,78,2.0,False,Possible,17,16,2,3,4,-1,3,0,Group Stage,False,3,0,2,1,3,4,False,15,2,-1,28.1
+Japan,F,AFC,8,0,Round of 16,Round of 16,Takumi Minamino,580,78,2.0,False,Possible,18,18,5,7,3,4,2,1,Round of 32,True,4,1,2,1,8,5,False,15,2,0,27.2
+Switzerland,B,UEFA,12,0,Quarterfinal,Round of 16,Granit Xhaka,490,82,1.5,False,Possible,19,19,7,7,3,4,1,3,Quarterfinal,True,6,4,1,1,10,6,False,19,1,0,39.4
+Iran,G,AFC,7,0,Group Stage,Group Stage,Mehdi Taremi,90,55,0.2,False,Low Chance,21,20,3,3,3,0,3,0,Group Stage,False,3,0,3,0,3,3,False,41,3,0,6.9
+Austria,J,UEFA,8,0,3rd Place,Group Stage,Marcel Sabitzer,380,68,1.0,False,Possible,24,24,4,6,6,0,2,1,Round of 32,True,4,1,1,2,6,9,False,25,2,0,23.0
+Ecuador,E,CONMEBOL,5,0,Round of 16,Group Stage,Moises Caicedo,370,87,1.5,False,Possible,23,23,4,2,2,0,3,1,Round of 32,True,4,1,1,2,2,4,False,26,3,0,19.7
+South Korea,A,AFC,11,0,Semifinal,Round of 16,Lee Kang-in,480,70,0.4,False,Low Chance,25,25,3,2,3,-1,3,0,Group Stage,False,3,1,0,2,2,3,False,20,2,-1,30.8
+Australia,D,AFC,7,0,Round of 16,Round of 16,Mitchell Duke,250,58,0.2,False,Low Chance,27,27,4,2,2,0,2,1,Round of 32,True,4,1,1,2,3,3,False,31,3,1,15.7
+Egypt,G,CAF,4,0,Round of 16,Did not qualify,Mohamed Salah,450,68,0.4,False,Low Chance,29,29,5,5,3,2,2,2,Round of 16,True,5,2,2,1,8,7,False,24,2,0,34.7
+Canada,B,CONCACAF,2,0,Group Stage,Group Stage,Jonathan David,480,72,0.7,False,Low Chance,30,30,4,8,3,5,2,2,Round of 16,True,5,2,1,2,9,6,True,20,2,0,38.6
+Ivory Coast,E,CAF,4,0,Group Stage,Group Stage,Sebastien Haller,470,64,0.5,False,Low Chance,34,33,6,4,2,2,2,1,Round of 32,True,4,2,0,2,5,4,False,23,2,0,25.1
+Qatar,B,AFC,2,0,Group Stage,Group Stage,Akram Afif,95,35,0.1,False,Low Chance,55,56,1,2,10,-8,4,0,Group Stage,False,3,0,1,2,2,10,False,40,4,0,7.6
+Algeria,J,CAF,4,0,Round of 16,Round of 16,Islam Slimani,240,52,0.4,False,Low Chance,28,28,4,5,7,-2,3,1,Round of 32,True,4,1,1,2,5,9,False,32,3,0,14.5
+Sweden,F,UEFA,12,0,Final,Did not qualify,Viktor Gyokeres,480,66,1.5,False,Possible,38,38,4,7,7,0,3,1,Round of 32,True,4,1,1,2,7,10,False,20,3,0,22.5
+Tunisia,F,CAF,6,0,Group Stage,Group Stage,Hannibal Mejbri,200,40,0.2,False,Low Chance,44,45,0,2,12,-10,4,0,Group Stage,False,3,0,0,3,2,12,False,33,4,0,9.4
+Czechia,A,UEFA,9,0,Final,Did not qualify,Patrik Schick,320,64,0.5,False,Low Chance,41,40,1,2,6,-4,4,0,Group Stage,False,3,0,1,2,2,6,False,28,3,-1,20.5
+Turkiye,D,UEFA,4,0,3rd Place,Did not qualify,Arda Guler,620,70,1.5,False,Possible,22,22,3,3,5,-2,4,0,Group Stage,False,3,1,0,2,3,5,False,13,1,-3,39.0
+Norway,I,UEFA,4,0,Round of 16,Did not qualify,Erling Haaland,650,65,4.0,False,Possible,31,31,6,8,7,1,2,3,Quarterfinal,True,6,4,0,2,13,11,False,11,2,0,23.3
+Scotland,C,UEFA,9,0,Group Stage,Did not qualify,Scott McTominay,290,55,0.4,False,Low Chance,43,42,3,1,4,-3,3,0,Group Stage,False,3,1,0,2,1,4,False,29,3,0,14.1
+DR Congo,K,CAF,2,0,Group Stage,Did not qualify,Yoane Wissa,190,48,0.1,False,Low Chance,46,46,4,4,3,1,3,1,Round of 32,True,4,1,1,2,5,5,False,35,3,0,9.9
+Bosnia and Herzegovina,B,UEFA,1,0,Group Stage,Group Stage,Ermedin Demirovic,180,42,0.6,False,Low Chance,65,64,4,5,6,-1,3,1,Round of 32,True,4,1,1,2,5,8,False,36,3,0,14.5
+Panama,L,CONCACAF,2,0,Group Stage,Group Stage,Adolfo Machado,105,38,0.1,False,Low Chance,33,34,0,0,4,-4,4,0,Group Stage,False,3,0,0,3,0,4,False,39,4,0,5.3
+Saudi Arabia,H,AFC,6,0,Round of 16,Group Stage,Salem Al-Dawsari,155,45,0.1,False,Low Chance,61,61,2,1,5,-4,4,0,Group Stage,False,3,0,2,1,1,5,False,37,3,-1,7.5
+South Africa,A,CAF,3,0,Group Stage,Group Stage,Percy Tau,110,40,0.1,False,Low Chance,60,60,4,2,3,-1,2,1,Round of 32,True,4,1,1,2,2,4,False,38,4,2,7.1
+Iraq,I,AFC,1,0,Group Stage,Did not qualify,Mohanad Ali,55,18,0.1,False,Low Chance,57,57,0,1,12,-11,4,0,Group Stage,False,3,0,0,3,1,12,False,45,4,0,2.0
+Uzbekistan,K,AFC,1,0,First Appearance,Did not qualify,Abdukodir Khusanov,85,22,0.1,True,Low Chance,50,50,0,2,11,-9,4,0,Group Stage,False,3,0,0,3,2,11,False,42,4,0,4.4
+Paraguay,D,CONMEBOL,9,0,Quarterfinal,Group Stage,Miguel Almiron,200,45,0.7,False,Low Chance,40,41,4,2,4,-2,3,2,Round of 16,True,5,2,1,2,3,6,False,33,4,1,12.6
+Ghana,L,CAF,4,0,Quarterfinal,Group Stage,Mohammed Kudus,260,52,0.4,False,Low Chance,74,73,4,2,2,0,3,1,Round of 32,True,4,1,1,2,2,3,False,30,3,0,13.2
+Jordan,J,AFC,1,0,First Appearance,Did not qualify,Yazan Al-Naimat,50,20,0.1,True,Low Chance,63,63,0,3,8,-5,4,0,Group Stage,False,3,0,0,3,3,8,False,47,4,0,3.0
+Cape Verde,H,CAF,1,0,First Appearance,Did not qualify,Garry Rodrigues,80,35,0.1,True,Low Chance,69,67,3,2,2,0,2,1,Round of 32,True,4,0,3,1,4,5,False,43,4,2,3.9
+Curacao,E,CONCACAF,1,0,First Appearance,Did not qualify,Leandro Bacuna,55,19,0.04,True,Low Chance,82,82,1,1,9,-8,4,0,Group Stage,False,3,0,1,2,1,9,False,45,4,0,2.9
+Haiti,C,CONCACAF,2,0,Group Stage,Did not qualify,Frantzdy Pierrot,40,20,0.04,False,Low Chance,83,83,0,2,8,-6,4,0,Group Stage,False,3,0,0,3,2,8,False,48,4,0,2.0
+New Zealand,G,OFC,3,0,Group Stage,Group Stage,Chris Wood,75,22,0.1,False,Low Chance,85,85,1,4,10,-6,4,0,Group Stage,False,3,0,1,2,4,10,False,44,4,0,5.8

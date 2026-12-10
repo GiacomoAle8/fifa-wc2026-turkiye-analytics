@@ -1,0 +1,209 @@
+match_id,date,stage,group,team,opponent,goals_for,goals_against,winner,decided_by_penalties,extra_time,result,points
+1,2026-06-11,Group Stage,A,Mexico,South Africa,2,0,Mexico,False,False,W,3.0
+1,2026-06-11,Group Stage,A,South Africa,Mexico,0,2,Mexico,False,False,L,0.0
+2,2026-06-11,Group Stage,A,Czechia,South Korea,1,2,South Korea,False,False,L,0.0
+2,2026-06-11,Group Stage,A,South Korea,Czechia,2,1,South Korea,False,False,W,3.0
+3,2026-06-12,Group Stage,B,Bosnia and Herzegovina,Canada,1,1,Draw,False,False,D,1.0
+3,2026-06-12,Group Stage,B,Canada,Bosnia and Herzegovina,1,1,Draw,False,False,D,1.0
+4,2026-06-12,Group Stage,D,Paraguay,United States,1,4,United States,False,False,L,0.0
+4,2026-06-12,Group Stage,D,United States,Paraguay,4,1,United States,False,False,W,3.0
+5,2026-06-13,Group Stage,B,Qatar,Switzerland,1,1,Draw,False,False,D,1.0
+5,2026-06-13,Group Stage,B,Switzerland,Qatar,1,1,Draw,False,False,D,1.0
+6,2026-06-13,Group Stage,C,Brazil,Morocco,1,1,Draw,False,False,D,1.0
+6,2026-06-13,Group Stage,C,Morocco,Brazil,1,1,Draw,False,False,D,1.0
+7,2026-06-13,Group Stage,C,Haiti,Scotland,0,1,Scotland,False,False,L,0.0
+7,2026-06-13,Group Stage,C,Scotland,Haiti,1,0,Scotland,False,False,W,3.0
+8,2026-06-13,Group Stage,D,Australia,Turkiye,2,0,Australia,False,False,W,3.0
+8,2026-06-13,Group Stage,D,Turkiye,Australia,0,2,Australia,False,False,L,0.0
+9,2026-06-14,Group Stage,E,Curacao,Germany,1,7,Germany,False,False,L,0.0
+9,2026-06-14,Group Stage,E,Germany,Curacao,7,1,Germany,False,False,W,3.0
+10,2026-06-14,Group Stage,E,Ecuador,Ivory Coast,0,1,Ivory Coast,False,False,L,0.0
+10,2026-06-14,Group Stage,E,Ivory Coast,Ecuador,1,0,Ivory Coast,False,False,W,3.0
+11,2026-06-14,Group Stage,F,Japan,Netherlands,2,2,Draw,False,False,D,1.0
+11,2026-06-14,Group Stage,F,Netherlands,Japan,2,2,Draw,False,False,D,1.0
+12,2026-06-14,Group Stage,F,Sweden,Tunisia,5,1,Sweden,False,False,W,3.0
+12,2026-06-14,Group Stage,F,Tunisia,Sweden,1,5,Sweden,False,False,L,0.0
+13,2026-06-15,Group Stage,G,Belgium,Egypt,1,1,Draw,False,False,D,1.0
+13,2026-06-15,Group Stage,G,Egypt,Belgium,1,1,Draw,False,False,D,1.0
+14,2026-06-15,Group Stage,G,Iran,New Zealand,2,2,Draw,False,False,D,1.0
+14,2026-06-15,Group Stage,G,New Zealand,Iran,2,2,Draw,False,False,D,1.0
+15,2026-06-15,Group Stage,H,Cape Verde,Spain,0,0,Draw,False,False,D,1.0
+15,2026-06-15,Group Stage,H,Spain,Cape Verde,0,0,Draw,False,False,D,1.0
+16,2026-06-15,Group Stage,H,Saudi Arabia,Uruguay,1,1,Draw,False,False,D,1.0
+16,2026-06-15,Group Stage,H,Uruguay,Saudi Arabia,1,1,Draw,False,False,D,1.0
+17,2026-06-16,Group Stage,I,France,Senegal,3,1,France,False,False,W,3.0
+17,2026-06-16,Group Stage,I,Senegal,France,1,3,France,False,False,L,0.0
+18,2026-06-16,Group Stage,I,Iraq,Norway,1,4,Norway,False,False,L,0.0
+18,2026-06-16,Group Stage,I,Norway,Iraq,4,1,Norway,False,False,W,3.0
+19,2026-06-16,Group Stage,J,Algeria,Argentina,0,3,Argentina,False,False,L,0.0
+19,2026-06-16,Group Stage,J,Argentina,Algeria,3,0,Argentina,False,False,W,3.0
+20,2026-06-16,Group Stage,J,Austria,Jordan,3,1,Austria,False,False,W,3.0
+20,2026-06-16,Group Stage,J,Jordan,Austria,1,3,Austria,False,False,L,0.0
+21,2026-06-17,Group Stage,K,DR Congo,Portugal,1,1,Draw,False,False,D,1.0
+21,2026-06-17,Group Stage,K,Portugal,DR Congo,1,1,Draw,False,False,D,1.0
+22,2026-06-17,Group Stage,K,Colombia,Uzbekistan,3,1,Colombia,False,False,W,3.0
+22,2026-06-17,Group Stage,K,Uzbekistan,Colombia,1,3,Colombia,False,False,L,0.0
+23,2026-06-17,Group Stage,L,Croatia,England,2,4,England,False,False,L,0.0
+23,2026-06-17,Group Stage,L,England,Croatia,4,2,England,False,False,W,3.0
+24,2026-06-17,Group Stage,L,Ghana,Panama,1,0,Ghana,False,False,W,3.0
+24,2026-06-17,Group Stage,L,Panama,Ghana,0,1,Ghana,False,False,L,0.0
+25,2026-06-18,Group Stage,A,Czechia,South Africa,1,1,Draw,False,False,D,1.0
+25,2026-06-18,Group Stage,A,South Africa,Czechia,1,1,Draw,False,False,D,1.0
+26,2026-06-18,Group Stage,A,Mexico,South Korea,1,0,Mexico,False,False,W,3.0
+26,2026-06-18,Group Stage,A,South Korea,Mexico,0,1,Mexico,False,False,L,0.0
+27,2026-06-18,Group Stage,B,Bosnia and Herzegovina,Switzerland,1,4,Switzerland,False,False,L,0.0
+27,2026-06-18,Group Stage,B,Switzerland,Bosnia and Herzegovina,4,1,Switzerland,False,False,W,3.0
+28,2026-06-18,Group Stage,B,Canada,Qatar,6,0,Canada,False,False,W,3.0
+28,2026-06-18,Group Stage,B,Qatar,Canada,0,6,Canada,False,False,L,0.0
+29,2026-06-19,Group Stage,C,Morocco,Scotland,1,0,Morocco,False,False,W,3.0
+29,2026-06-19,Group Stage,C,Scotland,Morocco,0,1,Morocco,False,False,L,0.0
+30,2026-06-19,Group Stage,C,Brazil,Haiti,3,0,Brazil,False,False,W,3.0
+30,2026-06-19,Group Stage,C,Haiti,Brazil,0,3,Brazil,False,False,L,0.0
+31,2026-06-19,Group Stage,D,Australia,United States,0,2,United States,False,False,L,0.0
+31,2026-06-19,Group Stage,D,United States,Australia,2,0,United States,False,False,W,3.0
+32,2026-06-19,Group Stage,D,Paraguay,Turkiye,1,0,Paraguay,False,False,W,3.0
+32,2026-06-19,Group Stage,D,Turkiye,Paraguay,0,1,Paraguay,False,False,L,0.0
+33,2026-06-20,Group Stage,E,Germany,Ivory Coast,2,1,Germany,False,False,W,3.0
+33,2026-06-20,Group Stage,E,Ivory Coast,Germany,1,2,Germany,False,False,L,0.0
+34,2026-06-20,Group Stage,E,Curacao,Ecuador,0,0,Draw,False,False,D,1.0
+34,2026-06-20,Group Stage,E,Ecuador,Curacao,0,0,Draw,False,False,D,1.0
+35,2026-06-20,Group Stage,F,Netherlands,Sweden,5,1,Netherlands,False,False,W,3.0
+35,2026-06-20,Group Stage,F,Sweden,Netherlands,1,5,Netherlands,False,False,L,0.0
+36,2026-06-20,Group Stage,F,Japan,Tunisia,4,0,Japan,False,False,W,3.0
+36,2026-06-20,Group Stage,F,Tunisia,Japan,0,4,Japan,False,False,L,0.0
+37,2026-06-21,Group Stage,G,Belgium,Iran,0,0,Draw,False,False,D,1.0
+37,2026-06-21,Group Stage,G,Iran,Belgium,0,0,Draw,False,False,D,1.0
+38,2026-06-21,Group Stage,G,Egypt,New Zealand,3,1,Egypt,False,False,W,3.0
+38,2026-06-21,Group Stage,G,New Zealand,Egypt,1,3,Egypt,False,False,L,0.0
+39,2026-06-21,Group Stage,H,Saudi Arabia,Spain,0,4,Spain,False,False,L,0.0
+39,2026-06-21,Group Stage,H,Spain,Saudi Arabia,4,0,Spain,False,False,W,3.0
+40,2026-06-21,Group Stage,H,Cape Verde,Uruguay,2,2,Draw,False,False,D,1.0
+40,2026-06-21,Group Stage,H,Uruguay,Cape Verde,2,2,Draw,False,False,D,1.0
+41,2026-06-22,Group Stage,I,France,Iraq,3,0,France,False,False,W,3.0
+41,2026-06-22,Group Stage,I,Iraq,France,0,3,France,False,False,L,0.0
+42,2026-06-22,Group Stage,I,Norway,Senegal,3,2,Norway,False,False,W,3.0
+42,2026-06-22,Group Stage,I,Senegal,Norway,2,3,Norway,False,False,L,0.0
+43,2026-06-22,Group Stage,J,Argentina,Austria,2,0,Argentina,False,False,W,3.0
+43,2026-06-22,Group Stage,J,Austria,Argentina,0,2,Argentina,False,False,L,0.0
+44,2026-06-22,Group Stage,J,Algeria,Jordan,2,1,Algeria,False,False,W,3.0
+44,2026-06-22,Group Stage,J,Jordan,Algeria,1,2,Algeria,False,False,L,0.0
+45,2026-06-23,Group Stage,K,Portugal,Uzbekistan,5,0,Portugal,False,False,W,3.0
+45,2026-06-23,Group Stage,K,Uzbekistan,Portugal,0,5,Portugal,False,False,L,0.0
+46,2026-06-23,Group Stage,K,Colombia,DR Congo,1,0,Colombia,False,False,W,3.0
+46,2026-06-23,Group Stage,K,DR Congo,Colombia,0,1,Colombia,False,False,L,0.0
+47,2026-06-23,Group Stage,L,England,Ghana,0,0,Draw,False,False,D,1.0
+47,2026-06-23,Group Stage,L,Ghana,England,0,0,Draw,False,False,D,1.0
+48,2026-06-23,Group Stage,L,Croatia,Panama,1,0,Croatia,False,False,W,3.0
+48,2026-06-23,Group Stage,L,Panama,Croatia,0,1,Croatia,False,False,L,0.0
+49,2026-06-24,Group Stage,A,Czechia,Mexico,0,3,Mexico,False,False,L,0.0
+49,2026-06-24,Group Stage,A,Mexico,Czechia,3,0,Mexico,False,False,W,3.0
+50,2026-06-24,Group Stage,A,South Africa,South Korea,1,0,South Africa,False,False,W,3.0
+50,2026-06-24,Group Stage,A,South Korea,South Africa,0,1,South Africa,False,False,L,0.0
+51,2026-06-24,Group Stage,B,Canada,Switzerland,1,2,Switzerland,False,False,L,0.0
+51,2026-06-24,Group Stage,B,Switzerland,Canada,2,1,Switzerland,False,False,W,3.0
+52,2026-06-24,Group Stage,B,Bosnia and Herzegovina,Qatar,3,1,Bosnia and Herzegovina,False,False,W,3.0
+52,2026-06-24,Group Stage,B,Qatar,Bosnia and Herzegovina,1,3,Bosnia and Herzegovina,False,False,L,0.0
+53,2026-06-24,Group Stage,C,Brazil,Scotland,3,0,Brazil,False,False,W,3.0
+53,2026-06-24,Group Stage,C,Scotland,Brazil,0,3,Brazil,False,False,L,0.0
+54,2026-06-24,Group Stage,C,Haiti,Morocco,2,4,Morocco,False,False,L,0.0
+54,2026-06-24,Group Stage,C,Morocco,Haiti,4,2,Morocco,False,False,W,3.0
+55,2026-06-25,Group Stage,D,Turkiye,United States,3,2,Turkiye,False,False,W,3.0
+55,2026-06-25,Group Stage,D,United States,Turkiye,2,3,Turkiye,False,False,L,0.0
+56,2026-06-25,Group Stage,D,Australia,Paraguay,0,0,Draw,False,False,D,1.0
+56,2026-06-25,Group Stage,D,Paraguay,Australia,0,0,Draw,False,False,D,1.0
+57,2026-06-25,Group Stage,E,Ecuador,Germany,2,1,Ecuador,False,False,W,3.0
+57,2026-06-25,Group Stage,E,Germany,Ecuador,1,2,Ecuador,False,False,L,0.0
+58,2026-06-25,Group Stage,E,Curacao,Ivory Coast,0,2,Ivory Coast,False,False,L,0.0
+58,2026-06-25,Group Stage,E,Ivory Coast,Curacao,2,0,Ivory Coast,False,False,W,3.0
+59,2026-06-25,Group Stage,F,Japan,Sweden,1,1,Draw,False,False,D,1.0
+59,2026-06-25,Group Stage,F,Sweden,Japan,1,1,Draw,False,False,D,1.0
+60,2026-06-25,Group Stage,F,Netherlands,Tunisia,3,1,Netherlands,False,False,W,3.0
+60,2026-06-25,Group Stage,F,Tunisia,Netherlands,1,3,Netherlands,False,False,L,0.0
+61,2026-06-26,Group Stage,G,Egypt,Iran,1,1,Draw,False,False,D,1.0
+61,2026-06-26,Group Stage,G,Iran,Egypt,1,1,Draw,False,False,D,1.0
+62,2026-06-26,Group Stage,G,Belgium,New Zealand,5,1,Belgium,False,False,W,3.0
+62,2026-06-26,Group Stage,G,New Zealand,Belgium,1,5,Belgium,False,False,L,0.0
+63,2026-06-26,Group Stage,H,Cape Verde,Saudi Arabia,0,0,Draw,False,False,D,1.0
+63,2026-06-26,Group Stage,H,Saudi Arabia,Cape Verde,0,0,Draw,False,False,D,1.0
+64,2026-06-26,Group Stage,H,Spain,Uruguay,1,0,Spain,False,False,W,3.0
+64,2026-06-26,Group Stage,H,Uruguay,Spain,0,1,Spain,False,False,L,0.0
+65,2026-06-26,Group Stage,I,France,Norway,4,1,France,False,False,W,3.0
+65,2026-06-26,Group Stage,I,Norway,France,1,4,France,False,False,L,0.0
+66,2026-06-26,Group Stage,I,Iraq,Senegal,0,5,Senegal,False,False,L,0.0
+66,2026-06-26,Group Stage,I,Senegal,Iraq,5,0,Senegal,False,False,W,3.0
+67,2026-06-27,Group Stage,J,Algeria,Austria,3,3,Draw,False,False,D,1.0
+67,2026-06-27,Group Stage,J,Austria,Algeria,3,3,Draw,False,False,D,1.0
+68,2026-06-27,Group Stage,J,Argentina,Jordan,3,1,Argentina,False,False,W,3.0
+68,2026-06-27,Group Stage,J,Jordan,Argentina,1,3,Argentina,False,False,L,0.0
+69,2026-06-27,Group Stage,K,Colombia,Portugal,0,0,Draw,False,False,D,1.0
+69,2026-06-27,Group Stage,K,Portugal,Colombia,0,0,Draw,False,False,D,1.0
+70,2026-06-27,Group Stage,K,DR Congo,Uzbekistan,3,1,DR Congo,False,False,W,3.0
+70,2026-06-27,Group Stage,K,Uzbekistan,DR Congo,1,3,DR Congo,False,False,L,0.0
+71,2026-06-27,Group Stage,L,Croatia,Ghana,2,1,Croatia,False,False,W,3.0
+71,2026-06-27,Group Stage,L,Ghana,Croatia,1,2,Croatia,False,False,L,0.0
+72,2026-06-27,Group Stage,L,England,Panama,2,0,England,False,False,W,3.0
+72,2026-06-27,Group Stage,L,Panama,England,0,2,England,False,False,L,0.0
+73,2026-06-28,Round of 32,,Canada,South Africa,1,0,Canada,False,False,W,
+73,2026-06-28,Round of 32,,South Africa,Canada,0,1,Canada,False,False,L,
+74,2026-06-29,Round of 32,,Brazil,Japan,2,1,Brazil,False,False,W,
+74,2026-06-29,Round of 32,,Japan,Brazil,1,2,Brazil,False,False,L,
+75,2026-06-29,Round of 32,,Germany,Paraguay,1,1,Paraguay,True,True,L,
+75,2026-06-29,Round of 32,,Paraguay,Germany,1,1,Paraguay,True,True,W,
+76,2026-06-29,Round of 32,,Morocco,Netherlands,1,1,Morocco,True,True,W,
+76,2026-06-29,Round of 32,,Netherlands,Morocco,1,1,Morocco,True,True,L,
+77,2026-06-30,Round of 32,,Ivory Coast,Norway,1,2,Norway,False,False,L,
+77,2026-06-30,Round of 32,,Norway,Ivory Coast,2,1,Norway,False,False,W,
+78,2026-06-30,Round of 32,,France,Sweden,3,0,France,False,False,W,
+78,2026-06-30,Round of 32,,Sweden,France,0,3,France,False,False,L,
+79,2026-06-30,Round of 32,,Ecuador,Mexico,0,2,Mexico,False,False,L,
+79,2026-06-30,Round of 32,,Mexico,Ecuador,2,0,Mexico,False,False,W,
+80,2026-07-01,Round of 32,,DR Congo,England,1,2,England,False,False,L,
+80,2026-07-01,Round of 32,,England,DR Congo,2,1,England,False,False,W,
+81,2026-07-01,Round of 32,,Belgium,Senegal,3,2,Belgium,False,False,W,
+81,2026-07-01,Round of 32,,Senegal,Belgium,2,3,Belgium,False,False,L,
+82,2026-07-01,Round of 32,,Bosnia and Herzegovina,United States,0,2,United States,False,False,L,
+82,2026-07-01,Round of 32,,United States,Bosnia and Herzegovina,2,0,United States,False,False,W,
+83,2026-07-02,Round of 32,,Austria,Spain,0,3,Spain,False,False,L,
+83,2026-07-02,Round of 32,,Spain,Austria,3,0,Spain,False,False,W,
+84,2026-07-02,Round of 32,,Croatia,Portugal,1,2,Portugal,False,False,L,
+84,2026-07-02,Round of 32,,Portugal,Croatia,2,1,Portugal,False,False,W,
+85,2026-07-02,Round of 32,,Algeria,Switzerland,0,2,Switzerland,False,False,L,
+85,2026-07-02,Round of 32,,Switzerland,Algeria,2,0,Switzerland,False,False,W,
+86,2026-07-03,Round of 32,,Australia,Egypt,1,1,Egypt,True,True,L,
+86,2026-07-03,Round of 32,,Egypt,Australia,1,1,Egypt,True,True,W,
+87,2026-07-03,Round of 32,,Argentina,Cape Verde,3,2,Argentina,False,False,W,
+87,2026-07-03,Round of 32,,Cape Verde,Argentina,2,3,Argentina,False,False,L,
+88,2026-07-03,Round of 32,,Colombia,Ghana,1,0,Colombia,False,False,W,
+88,2026-07-03,Round of 32,,Ghana,Colombia,0,1,Colombia,False,False,L,
+89,2026-07-04,Round of 16,,Canada,Morocco,0,3,Morocco,False,False,L,
+89,2026-07-04,Round of 16,,Morocco,Canada,3,0,Morocco,False,False,W,
+90,2026-07-04,Round of 16,,France,Paraguay,1,0,France,False,False,W,
+90,2026-07-04,Round of 16,,Paraguay,France,0,1,France,False,False,L,
+91,2026-07-05,Round of 16,,Brazil,Norway,1,2,Norway,False,False,L,
+91,2026-07-05,Round of 16,,Norway,Brazil,2,1,Norway,False,False,W,
+92,2026-07-05,Round of 16,,England,Mexico,3,2,England,False,False,W,
+92,2026-07-05,Round of 16,,Mexico,England,2,3,England,False,False,L,
+93,2026-07-06,Round of 16,,Portugal,Spain,0,1,Spain,False,False,L,
+93,2026-07-06,Round of 16,,Spain,Portugal,1,0,Spain,False,False,W,
+94,2026-07-06,Round of 16,,Belgium,United States,4,1,Belgium,False,False,W,
+94,2026-07-06,Round of 16,,United States,Belgium,1,4,Belgium,False,False,L,
+95,2026-07-07,Round of 16,,Argentina,Egypt,3,2,Argentina,False,False,W,
+95,2026-07-07,Round of 16,,Egypt,Argentina,2,3,Argentina,False,False,L,
+96,2026-07-07,Round of 16,,Colombia,Switzerland,0,0,Switzerland,True,True,L,
+96,2026-07-07,Round of 16,,Switzerland,Colombia,0,0,Switzerland,True,True,W,
+97,2026-07-09,Quarterfinal,,France,Morocco,2,0,France,False,False,W,
+97,2026-07-09,Quarterfinal,,Morocco,France,0,2,France,False,False,L,
+98,2026-07-10,Quarterfinal,,Belgium,Spain,1,2,Spain,False,False,L,
+98,2026-07-10,Quarterfinal,,Spain,Belgium,2,1,Spain,False,False,W,
+99,2026-07-11,Quarterfinal,,England,Norway,2,1,England,False,True,W,
+99,2026-07-11,Quarterfinal,,Norway,England,1,2,England,False,True,L,
+100,2026-07-11,Quarterfinal,,Argentina,Switzerland,3,1,Argentina,False,True,W,
+100,2026-07-11,Quarterfinal,,Switzerland,Argentina,1,3,Argentina,False,True,L,
+101,2026-07-14,Semifinal,,France,Spain,0,2,Spain,False,False,L,
+101,2026-07-14,Semifinal,,Spain,France,2,0,Spain,False,False,W,
+102,2026-07-15,Semifinal,,Argentina,England,2,1,Argentina,False,False,W,
+102,2026-07-15,Semifinal,,England,Argentina,1,2,Argentina,False,False,L,
+103,2026-07-18,Third Place Match,,England,France,6,4,England,False,False,W,
+103,2026-07-18,Third Place Match,,France,England,4,6,England,False,False,L,
+104,2026-07-19,Final,,Argentina,Spain,0,1,Spain,False,True,L,
+104,2026-07-19,Final,,Spain,Argentina,1,0,Spain,False,True,W,

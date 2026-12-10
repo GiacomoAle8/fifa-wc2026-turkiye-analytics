@@ -1,0 +1,13 @@
+group,team,market_value_eur_m,group_position,group_gap,advanced_from_group
+D,Turkiye,620,4,-3,False
+K,Portugal,980,2,-1,True
+I,France,1580,1,0,True
+H,Spain,1250,1,0,True
+L,England,1250,1,0,True
+J,Argentina,980,1,0,True
+F,Netherlands,870,1,0,True
+C,Brazil,1100,1,0,True
+G,Belgium,680,1,0,True
+E,Germany,980,1,0,True
+A,Mexico,650,1,0,True
+B,Switzerland,490,1,0,True

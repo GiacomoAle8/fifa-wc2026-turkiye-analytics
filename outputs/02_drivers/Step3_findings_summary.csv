@@ -1,0 +1,6 @@
+Hypothesis,Key evidence,Board relevance
+H1: Market value,Spearman rho = +0.812 for value vs group points (48 teams),Assess market value as an imperfect indicator of sporting strength
+H2: Expectations,Türkiye ranked #1 by value but finished #4; 1 group-value leaders finished last,Investigate the mismatch between squad value and competitive results
+H3: Attack,3 goals vs 5.50 xG; gap = -2.50,"Review chance quality, shot selection and finishing outcomes"
+H4: Defense,5 goals conceded vs 3.13 xGA; gap = +1.87,Review defensive chance prevention and goal-prevention outcomes
+H5: Match variation,Largest negative match gap: Paraguay (-2.77),Check whether the tournament discrepancy is concentrated in particular matches

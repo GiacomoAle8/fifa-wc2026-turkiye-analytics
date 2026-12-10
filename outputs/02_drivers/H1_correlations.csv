@@ -1,0 +1,4 @@
+Comparison,Spearman rho,p-value,N
+Market value vs group points,0.812,2.4080586958249208e-12,48
+Market value vs stage reached,0.72,7.788686625266434e-09,48
+FIFA ranking vs stage reached,-0.65,5.71151088915276e-07,48
